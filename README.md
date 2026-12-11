@@ -50,3 +50,7 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · [Recents](https://github.com/mchipta/HyperOS-Recents) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
