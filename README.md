@@ -1,6 +1,10 @@
+# HyperOS App Library — iOS-style app drawer
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS App Library cover"></p>
 
-# HyperOS App Library — iOS-style app drawer
+## English
 
 Categories and recently installed apps sit one swipe past the last Home screen. Search has a fast alphabetical index; holding an icon opens the launcher’s own shortcuts.
 
@@ -30,8 +34,9 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 **Библиотека приложений в стиле iOS.** Категории и недавно установленные приложения доступны за последней страницей рабочего стола. В поиске есть боковой алфавит, а по удержанию значка открывается родное меню лаунчера.
 
@@ -46,8 +51,6 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Лаунчер: `RELEASE-7.50.06.2593-09011655` (лаунчер HyperOS 3). На других сборках совместимость не подтверждена.
 
 **Откат.** Отключи модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
