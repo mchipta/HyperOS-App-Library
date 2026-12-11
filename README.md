@@ -1,39 +1,52 @@
-![HyperOS-App-Library · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS App Library cover"></p>
 
-# HyperOS-App-Library
+# HyperOS App Library — iOS-style app drawer
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-App-Library/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Categories and recently installed apps sit one swipe past the last Home screen. Search has a fast alphabetical index; holding an icon opens the launcher’s own shortcuts.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-App-Library?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-App-Library/stargazers)
 
-> Библиотека приложений в стиле iOS за последней страницей рабочего стола.
+**[Download APK](https://github.com/mchipta/HyperOS-App-Library/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Автокатегории, недавние приложения и поиск с боковым алфавитом. При удержании значка открывается родное меню MiuiHome. В основе сборки исправление залипания меню поверх рабочего стола.
+## Screenshots
 
-**Установка**
+<p align="center">
+  <img src="categories.webp" width="220" alt="Categories">
+  <img src="search.webp" width="220" alt="Alphabetical search">
+</p>
+<p align="center">Categories &nbsp;·&nbsp; Alphabetical search</p>
 
-Установи APK, включи его в LSPosed и выбери только `com.miui.home`. Выбери классический рабочий стол, перезапусти лаунчер и свайпни влево за последней страницей. Удержание строки поиска открывает управление расположением значков.
+## Install & activate
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Совместимость с другими лаунчерами не подтверждена.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-App-Library/releases/latest) and install it as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS App Library** and select only `com.miui.home`.
+3. In Home screen settings select **Classic**, then restart the launcher. Go to the last page and swipe left once more.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+Hold the search bar to manage icon placement. In search, Back first hides the keyboard; a second Back returns to categories.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+## Compatibility & rollback
 
----
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Launcher target: `RELEASE-7.50.06.2593-09011655` (HyperOS 3 launcher). Other builds are not confirmed.
 
-## English
+**Rollback:** Disable this module in LSPosed and reboot.
 
-> An iOS-inspired app library one swipe past your last home screen.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
-Automatic categories, recently added apps and an alphabetical search. Long-press an app for MiuiHome’s own shortcut menu. The latest base includes the fix for the menu sticking to the desktop.
+**Библиотека приложений в стиле iOS.** Категории и недавно установленные приложения доступны за последней страницей рабочего стола. В поиске есть боковой алфавит, а по удержанию значка открывается родное меню лаунчера.
 
-**Installation**
+**Установка и активация**
 
-Install the APK, enable it in LSPosed, and select only `com.miui.home`. Select the Classic home screen layout, restart the launcher, then swipe left past the last page. Hold the search bar to manage icon placement.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-App-Library/releases/latest) и установи как обычное приложение.
+2. Открой **LSPosed → Модули**, включи **HyperOS App Library** и отметь только `com.miui.home`.
+3. В настройках рабочего стола выбери **Классический** режим и перезапусти лаунчер. На последней странице свайпни влево ещё раз.
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Other launcher builds are not confirmed.
+Удерживай строку поиска для управления расположением значков. Жест «Назад» сначала закрывает клавиатуру, затем возвращает к категориям.
 
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Лаунчер: `RELEASE-7.50.06.2593-09011655` (лаунчер HyperOS 3). На других сборках совместимость не подтверждена.
 
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+**Откат.** Отключи модуль в LSPosed и перезагрузи телефон.
+
+</details>
+
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
