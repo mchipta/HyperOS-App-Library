@@ -12,7 +12,7 @@ Categories and recently installed apps sit one swipe past the last Home screen. 
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-App-Library?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-App-Library/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-App-Library/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
 ## Screenshots
 
@@ -24,7 +24,7 @@ Categories and recently installed apps sit one swipe past the last Home screen. 
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-App-Library/releases/latest) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS App Library** and select only `com.miui.home`.
 3. In Home screen settings select **Classic**, then restart the launcher. Go to the last page and swipe left once more.
 
@@ -42,7 +42,7 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-App-Library/releases/latest) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **HyperOS App Library** и отметь только `com.miui.home`.
 3. В настройках рабочего стола выбери **Классический** режим и перезапусти лаунчер. На последней странице свайпни влево ещё раз.
 
