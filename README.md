@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS App Library cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/app-library.jpg" width="680" alt="HyperOS App Library cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Categories and recently installed apps sit one swipe past the last Home screen. 
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-App-Library?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-App-Library/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## Screenshots
 
@@ -24,7 +24,7 @@ Categories and recently installed apps sit one swipe past the last Home screen. 
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS App Library** and select only `com.miui.home`.
 3. In Home screen settings select **Classic**, then restart the launcher. Go to the last page and swipe left once more.
 
@@ -42,7 +42,7 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **HyperOS App Library** и отметь только `com.miui.home`.
 3. В настройках рабочего стола выбери **Классический** режим и перезапусти лаунчер. На последней странице свайпни влево ещё раз.
 
@@ -54,6 +54,6 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 
 ## More modules
 
-[Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · [Recents](https://github.com/mchipta/HyperOS-Recents) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · [Recents](https://github.com/mchipta/HyperOS-Recents) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
