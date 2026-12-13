@@ -1,6 +1,6 @@
 # HyperOS App Library — iOS-style app drawer
 
-**Reference test setup / Тестовая конфигурация:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
 
 **[Standard APKs for existing ru.mchipta installations](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · Обычные APK для обновления поверх прежней версии.
 
