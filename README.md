@@ -1,7 +1,5 @@
 # HyperOS App Library — iOS-style app drawer
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
-
 **[Standard APKs for existing ru.mchipta installations](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · Обычные APK для обновления поверх прежней версии.
 
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
@@ -34,9 +32,7 @@ Categories and recently installed apps sit one swipe past the last Home screen. 
 
 Hold the search bar to manage icon placement. In search, Back first hides the keyboard; a second Back returns to categories.
 
-## Compatibility & rollback
-
-**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Launcher target: `RELEASE-7.50.06.2593-09011655` (HyperOS 3 launcher). Other builds are not confirmed.
+## Rollback
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
@@ -54,8 +50,6 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 
 Удерживай строку поиска для управления расположением значков. Жест «Назад» сначала закрывает клавиатуру, затем возвращает к категориям.
 
-**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Лаунчер: `RELEASE-7.50.06.2593-09011655` (лаунчер HyperOS 3). На других сборках совместимость не подтверждена.
-
 **Откат.** Отключи модуль в LSPosed и перезагрузи телефон.
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
@@ -63,3 +57,5 @@ Hold the search bar to manage icon placement. In search, Back first hides the ke
 ## More modules
 
 [Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · [Recents](https://github.com/mchipta/HyperOS-Recents) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
